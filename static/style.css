@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #eef;
+}
+.container {
+    margin: 24px auto;
+    width: 90%;
+    max-width: 900px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+nav {
+    background: #005;
+    color: #fff;
+    padding: 12px;
+}
+nav a {
+    color: #fff;
+    margin: 0 12px;
+    text-decoration: none;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+}
+th {
+    background: #005;
+    color: #fff;
+}
+form {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+label {
+    margin: 0 6px;
+    min-width: 80px;
+}
+input[type="text"], input[type="email"], input[type="password"], input[type="number"], select {
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+button {
+    padding: 6px 12px;
+    background: #0077cc;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background: #005fa3;
+}

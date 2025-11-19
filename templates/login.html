@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Login • CRUD FastAPI</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="container">
+    <h2>Login</h2>
+    <form action="/" method="post">
+        <label>Email:</label>
+        <input type="email" name="email" required />
+        <label>Senha:</label>
+        <input type="password" name="senha" required />
+        <button type="submit">Entrar</button>
+    </form>
+    <p style="color:red">{{ mensagem }}</p>
+    <p>Credenciais de teste: admin@local / admin</p>
+</div>
+</body>
+</html>

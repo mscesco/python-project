@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Produtos</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<nav>
+    <a href="/clientes">Clientes</a>
+    <a href="/produtos">Produtos</a>
+    <a href="/carrinho">Carrinho</a>
+    <a href="/logout">Logout</a>
+</nav>
+<div class="container">
+    <h2>Produtos</h2>
+    <form action="/produtos" method="post">
+        <label>Descrição:</label><input type="text" name="descricao" required />
+        <label>Estoque:</label><input type="number" name="qtde_estoque" required />
+        <label>Valor:</label><input type="number" step="0.01" name="valor" required />
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <table>
+        <tr><th>ID</th><th>Descrição</th><th>Estoque</th><th>Valor</th><th>Ações</th></tr>
+        {% for produto in produtos %}
+        <tr>
+            <td>{{ produto.id }}</td>
+            <td>{{ produto.descricao }}</td>
+            <td>{{ produto.qtde_estoque }}</td>
+            <td>{{ "%.2f"|format(produto.valor) }}</td>
+            <td><a href="/produtos/delete/{{ produto.id }}">Excluir</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+</body>
+</html>

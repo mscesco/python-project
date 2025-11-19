@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Clientes</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<nav>
+    <a href="/clientes">Clientes</a>
+    <a href="/produtos">Produtos</a>
+    <a href="/carrinho">Carrinho</a>
+    <a href="/logout">Logout</a>
+</nav>
+<div class="container">
+    <h2>Clientes</h2>
+    <form action="/clientes" method="post">
+        <label>Nome:</label><input type="text" name="nome" required />
+        <label>Email:</label><input type="email" name="email" required />
+        <label>Senha:</label><input type="password" name="senha" required />
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <table>
+        <tr><th>ID</th><th>Nome</th><th>Email</th><th>Ações</th></tr>
+        {% for cliente in clientes %}
+        <tr>
+            <td>{{ cliente.id }}</td>
+            <td>{{ cliente.nome }}</td>
+            <td>{{ cliente.email }}</td>
+            <td><a href="/clientes/delete/{{ cliente.id }}">Excluir</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+</body>
+</html>
